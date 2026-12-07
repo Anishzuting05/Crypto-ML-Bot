@@ -1,0 +1,14 @@
+ccxt
+pandas
+numpy
+scikit-learn
+python-dotenv
+ta
+plotly
+streamlit
+pytest
+loguru
+joblib
+pyarrow
+aiohttp
+tqdm

@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python Cache & Testing
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PyInstaller Build Artifacts (CRITICAL: Prevents >100MB file push)
+build/
+dist/
+*.spec
+
+# Project Data & Outputs (Keep .gitkeep to preserve directory structure)
+data/raw/*
+data/processed/*
+logs/*
+models/*
+reports/*
+*.zip
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!logs/.gitkeep
+!models/.gitkeep
+!reports/.gitkeep
